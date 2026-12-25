@@ -1,0 +1,11 @@
+numpy==1.26.4
+pandas==2.2.3
+scikit-learn==1.5.2
+matplotlib==3.9.2
+streamlit==1.40.2
+shap==0.46.0
+lime==0.2.0.1
+joblib==1.4.2
+ipykernel==6.29.5
+python-docx==1.1.2
+python-pptx==1.0.2

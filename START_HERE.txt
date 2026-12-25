@@ -1,0 +1,11 @@
+MGT244 | IntelliRetain AI | Student pack
+1. Extract the entire ZIP. Read Project_Brief.pdf and Data_Dictionary.md. The Word copy contains the same brief.
+2. Open a terminal in this folder with Python 3.11 installed. On Windows run
+python -m venv .venv
+.venv\Scripts\activate.bat
+python -m pip install -r requirements.txt
+python starter.py
+python -m streamlit run app.py
+Use Command Prompt for the activation line. On macOS/Linux use python3 for venv creation and source .venv/bin/activate instead.
+3. Expect 248500 rows. Stop Streamlit with Ctrl+C. Open Starter.ipynb in VS Code with the Jupyter extension and select the same environment. Install ipykernel if requested.
+4. Replace the preview in app.py with your own results. Keep starter.py unchanged for comparable simulation. Submit within seven days of the Teams posting. Follow the brief's checklist.
